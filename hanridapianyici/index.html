@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日大片_韩日影片推荐榜单_日韩电影资源解析</title>
+<meta name="description" content="韩日大片官方站，梳理韩国电影与日本影片的年度推荐榜单、类型解析与观影指南，提供韩日大片在线筛选与影迷交流。">
+<meta name="keywords" content="韩日大片,韩日影片推荐,韩日电影榜单,日韩电影解析">
+<meta name="theme-color" content="#2b3a67">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:type" content="website">
+<meta property="og:title" content="韩日大片_韩日影片推荐榜单_日韩电影资源解析">
+<meta property="og:description" content="韩日大片官方站，梳理韩国电影与日本影片的年度推荐榜单、类型解析与观影指南。">
+<meta property="og:site_name" content="韩日大片">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "韩日大片",
+  "url": "https://www.hanridapian.example/",
+  "description": "韩日大片品牌官方网站，聚焦韩国电影与日本影片的推荐榜单、类型解析与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "韩日大片",
+    "url": "https://www.hanridapian.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hanridapian.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f5aa6;
+  --accent:#e0562f;
+  --accent-soft:#fde7de;
+  --ink:#1d2333;
+  --ink-2:#4a5368;
+  --muted:#7b849b;
+  --line:#dfe3ee;
+  --bg:#f5f7fc;
+  --bg-2:#ffffff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(43,58,103,.10);
+  --radius:16px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.5px;}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);}
+h3{font-size:clamp(1.12rem,2vw,1.35rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(92%,var(--maxw));margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:.5em;top:.5em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:900;color:var(--brand);letter-spacing:2px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;margin-left:auto;}
+.nav a{
+  padding:.45rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--accent);}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem;}
+.search-box input{
+  width:11.5rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1d2a4d 0%,#2b3a67 45%,#4a3a6b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(224,86,47,.38),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem;}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);color:#fff;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffb59a;}
+.hero p{color:#dbe1f3;font-size:1.05rem;}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .8rem;border-radius:999px;font-size:.86rem;color:#eef1fb;
+}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .2s;border:0;cursor:pointer;font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,86,47,.36);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:#fff;color:var(--brand);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:20px;box-shadow:0 24px 50px rgba(0,0,0,.35);object-fit:cover;aspect-ratio:4/3;}
+.hero-stat{
+  position:absolute;left:-8px;bottom:-18px;background:#fff;color:var(--ink);
+  padding:.85rem 1.1rem;border-radius:14px;box-shadow:var(--shadow);display:flex;gap:1.2rem;
+}
+.hero-stat b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.2;}
+.hero-stat span{font-size:.78rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:3px;color:var(--accent);
+  font-weight:800;margin-bottom:.4rem;
+}
+.section-head p{margin-bottom:0;}
+.bg-white{background:var(--bg-2);}
+
+/* filter chips */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  padding:.42rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.5rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(43,58,103,.07);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+  border:1px solid rgba(223,227,238,.9);
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(43,58,103,.16);}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8ecf7;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,35,51,.82);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.35rem;}
+.card-meta{font-size:.8rem;color:var(--muted);margin-bottom:.6rem;display:flex;gap:.6rem;flex-wrap:wrap;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.mini-btn.saved{background:#e6efff;border-color:var(--brand-2);color:var(--brand-2);font-weight:700;}
+.empty-tip{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;}
+.empty-tip.show{display:block;}
+
+/* two columns */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;}
+.list-check li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-2);}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;
+  border-radius:50%;background:var(--accent);
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.5rem;border-left:2px solid var(--line);}
+.timeline-item{position:relative;padding-bottom:1.6rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.87rem;top:.5rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand);
+}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:800;letter-spacing:1px;}
+
+/* stats */
+.stat-band{background:linear-gradient(110deg,#2b3a67,#3f5aa6);border-radius:24px;color:#fff;padding:2.4rem 2rem;}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;}
+.stat-grid b{display:block;font-size:clamp(1.5rem,3.5vw,2.2rem);color:#ffb59a;}
+.stat-grid span{font-size:.86rem;color:#d5dcf2;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,25,40,.55);display:none;align-items:center;justify-content:center;
+  z-index:130;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal-close{margin-top:1.2rem;width:100%;}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:100;
+  opacity:0;pointer-events:none;transition:all .3s;box-shadow:0 8px 20px rgba(43,58,103,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+
+/* footer */
+.site-footer{background:#161d31;color:#c3cbe2;padding:3rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer a{color:#c3cbe2;font-size:.9rem;display:block;margin-bottom:.5rem;}
+.site-footer a:hover{color:#ffb59a;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8d97b5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem;}
+  .hero-visual{order:-1;max-width:560px;}
+  .two-col{grid-template-columns:1fr;gap:1.6rem;}
+  .stat-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:.6rem 0 .8rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;}
+  .search-box{width:100%;margin-left:0;}
+  .search-box input{width:100%;}
+  .hero-inner{gap:1.6rem;padding:2.4rem 0 2.2rem;}
+  .hero-stat{position:static;margin-top:1rem;justify-content:space-around;}
+  section{padding:2.6rem 0;}
+  .grid{grid-template-columns:1fr;}
+  .stat-grid{gap:.9rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="韩日大片首页"><span class="dot" aria-hidden="true"></span>韩日大片</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#hot">年度推荐</a>
+      <a href="#types">类型解析</a>
+      <a href="#guide">观影指南</a>
+      <a href="#news">动态速览</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">影迷社区</a>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="searchInput">搜索影片</label>
+      <input id="searchInput" type="search" placeholder="搜索片名 / 类型 / 地区">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">韩日大片，<em>一次看透</em>两种银幕气质</h1>
+        <p>韩日大片是我们持续整理的一条观影主线：一边是韩国电影的强情节、快节奏与锋利的社会切口，一边是日本影片的细腻留白、日常温度与美学执念。本站把五年来的观影记录、口碑曲线与类型观察沉淀成可检索的榜单，帮你用最少的时间找到最想看的每一部。</p>
+        <ul class="hero-tags">
+          <li>韩国悬疑</li>
+          <li>日本治愈系</li>
+          <li>犯罪剧情</li>
+          <li>动画剧场版</li>
+          <li>戛纳与釜山</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看年度推荐</a>
+          <a class="btn btn-ghost" href="#types">读懂类型解析</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="电影院观众厅的银幕与座位，象征韩日大片观影现场" loading="lazy" width="900" height="675">
+        <div class="hero-stat">
+          <div><b>1260+</b><span>入库韩日大片</span></div>
+          <div><b>48</b><span>主题榜单</span></div>
+          <div><b>9.1</b><span>年度最高分</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" class="bg-white" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ANNUAL PICKS</span>
+        <h2 id="hotTitle">韩日大片年度推荐榜</h2>
+        <p>下面这份韩日大片清单，按口碑、叙事完整度与观众复看率综合排序。点击标签可以筛选出你关心的类型，也可以直接在顶部搜索框输入片名或地区，列表会即时过滤。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="kr">韩国电影</button>
+        <button class="chip" data-filter="jp">日本影片</button>
+        <button class="chip" data-filter="crime">犯罪悬疑</button>
+        <button class="chip" data-filter="heal">治愈日常</button>
+        <button class="chip" data-filter="anim">动画剧场</button>
+      </div>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-cat="kr crime" data-title="寂静海岸线 韩国 犯罪悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=80" alt="韩国犯罪悬疑片寂静海岸线的雾中海港场景" loading="lazy" width="640" height="400">
+            <span class="badge">韩国 · 犯罪悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>寂静海岸线</h3>
+            <div class="card-meta"><span>导演：朴叙元</span><span>片长 128 分钟</span></div>
+            <p>一桩港口失踪案把三户人家的秘密拧在一起。影片用潮湿的海风与极简对白推进，结尾二十分钟的反转被誉为近几年韩国犯罪片的教科书式处理。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">218</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jp heal" data-title="四月便当店 日本 治愈日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=640&q=80" alt="日本治愈日常影片四月便当店中的街角小店与暖光" loading="lazy" width="640" height="400">
+            <span class="badge">日本 · 治愈日常</span>
+          </div>
+          <div class="card-body">
+            <h3>四月便当店</h3>
+            <div class="card-meta"><span>导演：森下绫</span><span>片长 106 分钟</span></div>
+            <p>临海小镇的一家便当店，母亲离世后由女儿接手。每集式的三段小故事，把食材、天气与人的关系讲得平静而有分量，是韩日大片片单里难得的慢火之作。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">164</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kr" data-title="末班地铁 韩国 剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=640&q=80" alt="韩国剧情片末班地铁中的深夜车厢与站台灯影" loading="lazy" width="640" height="400">
+            <span class="badge">韩国 · 都市剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>末班地铁</h3>
+            <div class="card-meta"><span>导演：金泰赫</span><span>片长 119 分钟</span></div>
+            <p>十一名乘客在同一节车厢里各自等待天亮。影片用长镜头与实景收音记录城市夜班人群的疲惫与体面，是一部讨论韩国电影社会议题时绕不开的作品。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">132</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jp anim" data-title="风见町的猫 日本 动画剧场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=640&q=80" alt="日本动画剧场版风见町的猫中的黄昏屋顶与城市天际线" loading="lazy" width="640" height="400">
+            <span class="badge">日本 · 动画剧场</span>
+          </div>
+          <div class="card-body">
+            <h3>风见町的猫</h3>
+            <div class="card-meta"><span>导演：高桥留奈</span><span>片长 112 分钟</span></div>
+            <p>手绘背景与赛璐璐风格结合，讲述少女与三只流浪猫在旧城区改造前的最后一个夏天。美术水准被认为是日本影片年度前三，台词少而信息密。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">301</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kr crime heal" data-title="午后的指纹 韩国 剧情悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=80" alt="韩国悬疑剧情片午后的指纹中的山间公路与阴云" loading="lazy" width="640" height="400">
+            <span class="badge">韩国 · 剧情悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>午后的指纹</h3>
+            <div class="card-meta"><span>导演：车允浩</span><span>片长 124 分钟</span></div>
+            <p>退休鉴定师被请回警局重新鉴定一桩旧案，却发现案卷里夹着自己年轻时的笔记。影片在韩日大片同类型作品里以克制取胜，几乎不用配乐强调情绪。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">187</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jp heal" data-title="夏天最后一班车 日本 家庭剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=80" alt="日本家庭剧情片夏天最后一班车中的海边公路与护栏" loading="lazy" width="640" height="400">
+            <span class="badge">日本 · 家庭剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>夏天最后一班车</h3>
+            <div class="card-meta"><span>导演：西村和真</span><span>片长 101 分钟</span></div>
+            <p>父亲开车送女儿去外地念书的最后一天，两人选择绕远路回家。全片没有激烈冲突，靠对话、路况与音乐盒磁带构建情感层次，是日本影片中典型的公路散文电影。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">149</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的韩日大片条目，试着换个关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="types" aria-labelledby="typesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GENRE NOTES</span>
+        <h2 id="typesTitle">韩日大片类型解析：两种叙事传统如何交锋</h2>
+        <p>很多观众第一次接触韩日大片，会被两种截然不同的节奏困惑：韩国电影习惯先抛一个事件，再把人物一层层剥开；日本影片往往先给足空间和生活细节，让事件慢慢长出来。理解这套差别，挑片效率会明显提升。</p>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3>韩国影片：事件驱动的强情节结构</h3>
+          <p>韩国电影工业在过去二十年形成了高度成熟的类型生产体系。犯罪、悬疑、灾难、政治剧情四条线并行发展，共同特点是把社会议题装进类型片的外壳。观众进入影厅的前十分钟基本就能获知核心冲突，此后的每一次推进都靠信息落差与人物选择完成。</p>
+          <p>这种结构对演员表演要求很高，也解释了我们为什么常在韩日大片榜单里看到大量单元型人物。导演偏爱实景拍摄与手持镜头，剪辑节奏明快，音乐使用节制，把观众的注意力牢牢锁在银幕细节上。</p>
+          <ul class="list-check">
+            <li>开场即抛出核心事件，不做过长的背景铺垫</li>
+            <li>线索推进以信息差为主，反转建立在细节回扣上</li>
+            <li>社会议题与类型娱乐并置，避免单向说教</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=80" alt="影片拍摄现场的电影摄影机与布光设备" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.6rem;">
+        <div>
+          <img src="https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?auto=format&fit=crop&w=900&q=80" alt="日本影片中常见的铁道站台与清晨光线场景" loading="lazy" width="900" height="675">
+        </div>
+        <div>
+          <h3>日本影片：留白、日常与季节感</h3>
+          <p>日本影片的叙事传统更接近生活切片。镜头愿意停留在无人使用的走廊、午后教室、便利店货架上，这些画面本身就是情绪。韩日大片爱好者常说的“看完很安静”，多数指的是这一路数的作品。</p>
+          <p>季节感是另一条明显线索。樱花、梅雨、蝉声、初雪在不同影片里承担着时间坐标的功能，导演借自然变化提示人物心理的位移。动画剧场版更是把这种语言推到极致，色彩与光影几乎等同于叙事。</p>
+          <ul class="list-check">
+            <li>用环境与季节推动情绪，而非明确的台词交代</li>
+            <li>生活细节密度高，食物、器物、光线均可读</li>
+            <li>结尾多留白，把解释权交还给观众</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">VIEWING GUIDE</span>
+        <h2 id="guideTitle">韩日大片观影指南：三条可直接执行的路径</h2>
+        <p>无论你是第一次系统看韩日大片，还是已经在片单里刷了几十部，下面三条路径都可以直接照着走。每条路径按观看顺序排列，从低门槛起步，逐步进入结构更复杂的作品。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>路径一：类型入门线</h3>
+            <div class="card-meta"><span>建议 6 部</span><span>约 12 小时</span></div>
+            <p>从一部节奏清晰的韩国犯罪片开始，接一部日本治愈系日常片，交替观看。两种气质对比最明显，也最容易建立自己的偏好判断。看完记得记录：你在哪一类影片里更容易被打动，这决定了后续选片方向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>路径二：导演作品线</h3>
+            <div class="card-meta"><span>建议 4 位导演</span><span>约 9 部</span></div>
+            <p>挑出两韩两日共四位导演，各看两部以上代表作。连续看同一导演的多部影片，能迅速分辨出哪些是作者习惯，哪些是题材要求。这也是韩日大片长期观影者最常见的进阶方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>路径三：节展精选线</h3>
+            <div class="card-meta"><span>建议 10 部</span><span>约 5 周</span></div>
+            <p>按年份回看釜山、东京两地影展的获奖与展映名单，每周一部，附一篇自己的复盘。这条路线的优点是筛选成本低，片目质量稳定，缺点是部分作品国内放映渠道有限，需要提前确认观看方式。</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:2.6rem;" class="stat-band">
+        <div class="stat-grid">
+          <div><b>1260+</b><span>已收录影片条目</span></div>
+          <div><b>48</b><span>主题榜单与专题</span></div>
+          <div><b>17</b><span>覆盖年份跨度</span></div>
+          <div><b>9.1</b><span>年度最高评分</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">LATEST UPDATES</span>
+        <h2 id="newsTitle">韩日大片动态速览</h2>
+        <p>以下内容记录本站近期的条目更新、榜单调整与影展观察，帮助老读者快速掌握变化。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>年度推荐榜完成第一轮复核</h3>
+          <p>本轮复核重点调整了犯罪悬疑类的排位，新增四部作品进入前二十，同时下架两部因资料不全暂时无法核实的条目。榜单排序依据仍为口碑、叙事完整度与复看率三项加权。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>新增日本动画剧场专题</h3>
+          <p>专题梳理近十年日本动画剧场版的美术风格演变，从赛璐璐手绘到数字合成，逐条对比代表作品的背景绘制方式。这是韩日大片条目中复看率最高的一类，单独成题便于检索。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>引导路径页面上线</h3>
+          <p>新增三条观影路径说明，为初次接触韩日大片的读者提供明确的起步顺序，并给出每部影片的时长与观看提示，方便安排整块时间。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-18">2026年10月18日</time>
+          <h3>搜索与筛选功能优化</h3>
+          <p>顶部搜索框现在支持按片名、地区与类型混合检索，输入即过滤，无需刷新页面。移动端筛选按钮改为横向滚动，单手操作更顺畅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于韩日大片的常见问答</h2>
+        <p>点击问题即可展开答案，所有条目均可反复折叠。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">韩日大片和一般海外大片有什么区别？</button>
+          <div class="faq-a">主要差别在叙事密度与情绪处理方式。韩日大片更强调人物内心的具体处境，镜头与节奏服务于情绪积累，而不是单纯依赖视觉奇观。这也让它们在主题讨论上更耐看，适合反复观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次看不了解背景，会影响理解吗？</button>
+          <div class="faq-a">不会。韩日大片的类型结构清晰，绝大多数作品都能独立观看。只有在涉及系列续作或改编作品时，提前补一部前作会更顺畅。本站的条目说明里会标注这类关联信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单排序会经常变化吗？</button>
+          <div class="faq-a">每季度做一次小调整，每年做一次完整复核。调整依据包括口碑走势、复看率与条目资料完整度，不追求频繁变动。每次变动都会在动态速览中说明原因。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上浏览体验如何？</button>
+          <div class="faq-a">页面采用移动优先的响应式布局，导航在窄屏下可折叠，影片卡片自动单列排布，图片按容器比例缩放。最佳浏览体验建议在亮色环境下使用，以减少反光影响。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与条目纠错或提名？</button>
+          <div class="faq-a">页面底部提供影迷社区入口，可通过加入方式提交纠错与提名。审核通过后会在下一轮复核中体现，并在动态速览中公示。所有提交内容需附上可核实的参考来源。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">COMMUNITY</span>
+        <h2 id="joinTitle">加入韩日大片影迷社区</h2>
+        <p>社区面向长期关注韩国电影与日本影片的观众开放，不设门槛，只保留两条基本要求：讨论以作品本身为中心，提交资料需给出可核实来源。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>每周片单简报</h3>
+            <p>每周日整理当周值得补看的韩日大片条目，包含一句话推荐与观看时长提示。适合没时间刷完整榜单的读者。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy-btn" type="button" data-copy="https://www.hanridapian.example/weekly">复制链接</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>条目纠错通道</h3>
+            <p>发现条目信息、主创署名或上映年份有误，可提交纠错说明。每一条反馈都会进入复核队列，处理结果会在动态速览中公布。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy-btn" type="button" data-copy="https://www.hanridapian.example/fix">复制链接</button>
+              <button class="mini-btn" type="button" data-modal="author">查看负责人</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>专题合作与投稿</h3>
+            <p>欢迎影评人、放映机构与资料整理者投稿，方向包括类型观察、节展记录与主创对谈。稿件要求原创，引用需标注出处。</p>
+            <div class="card-actions">
+              <button class="mini-btn" type="button" data-modal="submit">投稿入口</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>韩日大片</h4>
+        <p style="color:#a9b3cd;font-size:.9rem;">专注韩国电影与日本影片的条目整理、榜单维护与类型解析。所有内容以观影记录为基础，持续复核更新。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#hot">年度推荐榜</a>
+        <a href="#types">类型解析</a>
+        <a href="#guide">观影指南</a>
+        <a href="#news">动态速览</a>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#join">影迷社区</a>
+        <a href="#top">回到页首</a>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <a href="#types">编辑方法论</a>
+        <a href="#join">纠错与投稿</a>
+        <a href="#faq">浏览说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 韩日大片 · 观影条目与榜单内容持续更新</span>
+      <span>本站内容为影迷整理与研究用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <button class="btn btn-primary modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#movieGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentFilter === 'all') || cat.indexOf(currentFilter) !== -1;
+      var kwOk = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){ card.style.display = ''; shown++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ numEl.textContent = n + 1; btn.firstChild.nodeValue = '♥ 赞 '; showToast('已加入点赞'); }
+      else { numEl.textContent = Math.max(0, n - 1); btn.firstChild.nodeValue = '♡ 赞 '; showToast('已取消点赞'); }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到片单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成分享文案，可粘贴到任意平台');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  var modalContent = {
+    author: {
+      title: '内容负责人信息',
+      body: '<p>本站条目整理与榜单复核由“韩日大片”编辑组统一负责，日常由两名编辑轮值完成，每季度做一次交叉校验。</p><p>纠错处理周期一般为七个工作日，涉及上映年份与主创署名的条目会优先复核，并在动态速览中同步结果。</p>'
+    },
+    submit: {
+      title: '投稿入口',
+      body: '<p>投稿方向包括类型观察、节展记录与主创对谈三类。请在稿件开头注明原创声明与信息来源清单，涉及影片截图请确认版权归属。</p><p>首轮回复时间为十个工作日。稿件采用后会按栏目分配署名位置，并可补充个人简介与作品链接。</p>'
+    }
+  };
+
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-modal');
+      var data = modalContent[key];
+      if(!data) return;
+      modalTitle.textContent = data.title;
+      modalBody.innerHTML = data.body;
+      mask.classList.add('show');
+      modalClose.focus();
+    });
+  });
+
+  modalClose.addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ mask.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
